@@ -18,8 +18,8 @@ Open [http://localhost:3000](http://localhost:3000). The app is embedded as a fu
 | Variable | Required | Description |
 |----------|----------|-------------|
 | `OPENROUTER_API_KEY` | Yes | OpenRouter API key |
-| `OPENROUTER_MODEL_FAST` | No | Model for short JSON / routing tasks (default: `google/gemini-2.0-flash-001`) |
-| `OPENROUTER_MODEL_MAIN` | No | Model for full lyrics / album generation (default: `anthropic/claude-sonnet-4.5`) |
+| `OPENROUTER_MODEL_FAST` | No | Model for short JSON / routing tasks (default: `google/gemini-3-flash`) |
+| `OPENROUTER_MODEL_MAIN` | No | Model for full lyrics / album generation (default: `anthropic/claude-haiku-4.5`) |
 | `OPENROUTER_SITE_URL` | No | Public site URL sent to OpenRouter as `HTTP-Referer` |
 
 ## Deploy to Vercel

@@ -29,9 +29,9 @@ export async function POST(req: NextRequest) {
 
   const tier = body.tier === "fast" ? "fast" : "main";
   const fastModel =
-    process.env.OPENROUTER_MODEL_FAST ?? "google/gemini-2.0-flash-001";
+    process.env.OPENROUTER_MODEL_FAST ?? "google/gemini-3-flash";
   const mainModel =
-    process.env.OPENROUTER_MODEL_MAIN ?? "anthropic/claude-sonnet-4.5";
+    process.env.OPENROUTER_MODEL_MAIN ?? "anthropic/claude-haiku-4.5";
   const model = tier === "fast" ? fastModel : mainModel;
 
   const referer = (() => {
